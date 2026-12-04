@@ -41,7 +41,7 @@ function ContactSection() {
         },
         {
             contactId: t("daysAtKarmetal"),
-            contactLink: "https://raindrop.io/sedanur/days-at-karmetal-56571322",
+            contactLink: "https://sedanur.raindrop.page/days-at-karmetal-56571322",
             contactIcon: <FaRegFileArchive className='m-auto mr-2'/>
         },
 
